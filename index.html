@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media_Quaries</title>
+    <style>
+        .container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        justify-content: center;
+}
+
+    .box {
+        height: 100px;
+        width: 150px;
+        background-color:rgb(230, 45, 45);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        font-size: 25px;
+    }
+        @media (max-width: 768px) {
+            .box {
+            width: 45%;
+            background: linear-gradient(to right, orange, yellow);
+        }
+    }
+        @media (max-width: 480px) {
+            .box {
+            width: 100%;
+            background: linear-gradient(to right, green, aqua);
+        }
+    }
+         .rainbow{
+            height: 200px;
+            width: 350px;
+            border-radius: 200px 200px 0 0;        
+            background: linear-gradient(to bottom, red, orange, yellow, green, blue, indigo, violet
+            );
+    }
+         .Archery{
+            height: 200px;
+            width: 200px;
+            border-radius: 50%;
+            background: radial-gradient(rgb(189, 0, 0), rgb(171, 119, 23), rgb(207, 207, 15), rgb(86, 199, 86), rgb(11, 11, 208), rgb(170, 107, 215), rgb(202, 124, 202));
+         }
+         
+    </style>
+</head>
+<body><h3>Media Query</h3>
+    <div class="container">
+        <div class="box box1">Box 1</div>
+        <div class="box box2">Box 2</div>
+        <div class="box box3">Box 3</div>
+        <div class="box box4">Box 4</div>
+        <div class="box box5">Box 5</div>
+        <div class="box box6">Box 6</div>
+    </div>
+    <h3>RainBow</h3>
+        <div class="rainbow"></div>
+        <h3>Archery</h3>
+        <div class="Archery"></div>
+</body>
+</html>
